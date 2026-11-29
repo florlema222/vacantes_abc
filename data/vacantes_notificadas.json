@@ -1825,12 +1825,6 @@
   },
   "log_consultas": [
     {
-      "fecha": "2026-10-26T01:52:11.358823",
-      "total_encontradas": 3,
-      "nuevas": 0,
-      "estado": "OK - Sin coincidencias"
-    },
-    {
       "fecha": "2026-10-26T11:36:00.135274",
       "total_encontradas": 0,
       "nuevas": 0,
@@ -2423,6 +2417,12 @@
       "total_encontradas": 4,
       "nuevas": 0,
       "estado": "OK - Sin coincidencias"
+    },
+    {
+      "fecha": "2026-11-29T04:01:31.958400",
+      "total_encontradas": 0,
+      "nuevas": 0,
+      "estado": "ERROR - HTTPSConnectionPool(host='servicios3.abc.gob.ar', port=443): Max retries exceeded with url: /valorac"
     }
   ]
 }
