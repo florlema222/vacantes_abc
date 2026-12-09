@@ -1832,12 +1832,6 @@
   },
   "log_consultas": [
     {
-      "fecha": "2026-10-31T11:16:10.274919",
-      "total_encontradas": 0,
-      "nuevas": 0,
-      "estado": "OK - Sin vacantes"
-    },
-    {
       "fecha": "2026-10-31T16:20:42.577230",
       "total_encontradas": 0,
       "nuevas": 0,
@@ -2428,6 +2422,12 @@
     {
       "fecha": "2026-12-09T02:56:16.739881",
       "total_encontradas": 1,
+      "nuevas": 0,
+      "estado": "OK - Sin coincidencias"
+    },
+    {
+      "fecha": "2026-12-09T19:29:35.033238",
+      "total_encontradas": 2,
       "nuevas": 0,
       "estado": "OK - Sin coincidencias"
     }
