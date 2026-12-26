@@ -1832,12 +1832,6 @@
   },
   "log_consultas": [
     {
-      "fecha": "2026-11-14T21:42:01.515812",
-      "total_encontradas": 4,
-      "nuevas": 0,
-      "estado": "OK - Sin coincidencias"
-    },
-    {
       "fecha": "2026-11-15T03:15:47.374158",
       "total_encontradas": 4,
       "nuevas": 0,
@@ -2430,6 +2424,12 @@
       "total_encontradas": 0,
       "nuevas": 0,
       "estado": "OK - Sin vacantes"
+    },
+    {
+      "fecha": "2026-12-26T11:59:15.230716",
+      "total_encontradas": 0,
+      "nuevas": 0,
+      "estado": "ERROR - Expecting value: line 1 column 1 (char 0)"
     }
   ]
 }
